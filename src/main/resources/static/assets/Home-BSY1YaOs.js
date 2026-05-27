@@ -1,0 +1,1 @@
+import{u as n,p as o,s as r,g as u,v as a}from"./index-oZtclKSK.js";const _={__name:"Home",setup(m){const s=u();a();const e=n();o(()=>e.Token),o(()=>e.UserInfo);const t=o(()=>e.RoleType);return o(()=>e.UserId),r(async()=>{t.value=="管理员"?s.push("/Admin/UserList"):s.push("/Admin/HotelDataAnalysis")}),(c,p)=>null}};export{_ as default};
